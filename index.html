@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ </head>
+
+       <style>
+        #container{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            
+        }
+        #card{
+            width: 180px;
+            border: 2px solid;
+            border-radius: 10px;
+            text-align: center;
+            padding: 20px;
+            margin: 5px;
+        }
+        mark{
+            padding: 5px 10px;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>FlipKart</h1>
+        <h2>Cart<sup id="cart">0</sup></h2>
+        <h2>TotalBill:<span id="tb"></span></h2>
+        <input type="text" id="input" oninput="filterD()">
+    </center>
+    <div id="container">
+        
+
+    </div>
+
+   
+    
+
+    <script src="./app.js"></script>
+</body>
+</html>
